@@ -1,4 +1,4 @@
-# Practise file
+# This program demonstrates basic Python concepts.
 
 
 class Person:
