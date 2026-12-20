@@ -10,5 +10,5 @@ class Person:
         print("Hello, my name is {self.name}.".format(self=self))
 
 
-p = Person("Alice", 28)
+p = Person("Alice", 25)
 p.greet()  # Output: Hello, my name is Alice.
